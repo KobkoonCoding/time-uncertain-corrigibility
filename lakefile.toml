@@ -1,0 +1,6 @@
+name = "ThreeMoments"
+defaultTargets = ["ThreeMoments"]
+
+[[lean_lib]]
+name = "ThreeMoments"
+srcDir = "lean"
