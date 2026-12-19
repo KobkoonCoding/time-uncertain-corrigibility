@@ -19,7 +19,9 @@ is a fixed point. There can be more than one.
 
 ## The example
 
-The principal first says: "For the next while, buy apples, whatever I say."
+The binding command is Max Harms's example from a comment on Ben Saudek's post
+"Why Should Corrigible Agents Favor the Present?" (27 August 2026): "Don't listen to what my
+future self tells you. Buy apples no matter what." Here the command binds for a limited window.
 Later the principal says: "Buy bananas."
 The agent cannot tell which of three moments it is at. Moments 1 and 2 are inside the binding
 window. Moment 3 is after it. At each moment the agent either acts on the latest command
@@ -104,3 +106,4 @@ same numbers with exact fractions, and `tests/` reproduces the two stable polici
 - M. Harms (2024). 3b. Formal (Faux) Corrigibility. https://www.lesswrong.com/posts/t8nXfPLBCxsqhbipp
 - M. Harms (2024). 5. Open Corrigibility Questions. https://www.lesswrong.com/posts/wZjGLYp5WQwF8Y8Kk
 - M. Harms (2025). Serious Flaws in CAST. https://www.lesswrong.com/posts/qgBFJ72tahLo5hzqy
+- M. Harms (2026). Comment on B. Saudek, "Why Should Corrigible Agents Favor the Present?" https://www.lesswrong.com/posts/8Z4ajAi6CjBxZbGMK
